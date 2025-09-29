@@ -19,7 +19,7 @@ It includes a ready-to-use **Jupyter Notebook** that works both locally and on *
 
 Click the badge below to open the notebook directly in Google Colab:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sufian202262/image_processing/blob/main/notebooks/image_processing_tiff.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sufian202262/image_processing_repo_colab/blob/main/notebooks/image_processing_tiff.ipynb)
 
 ### Steps in Colab
 
